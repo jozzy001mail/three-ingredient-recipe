@@ -1,0 +1,1 @@
+{"description":"One line: a 3-ingredient recipe that tastes expensive — spaghetti, egg yolk, parmesan, off the heat with starchy water","license":"MIT","main":"main.ts","name":"three-ingredient-recipe","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
