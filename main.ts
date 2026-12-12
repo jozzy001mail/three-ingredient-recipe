@@ -36,6 +36,10 @@ function main(): void {
   if (!lower.includes("off the heat")) fail("line must keep the off-heat trick");
   if (!lower.includes("starchy water")) fail("line must keep the starchy water");
   if (!lower.includes("glossy silk")) fail("line must keep the glossy silk result");
+  // Second pass after running it: guard the "no cream" tell too — it is
+  // the clause that signals trattoria technique over a shortcut sauce,
+  // and a future edit must not quietly drop it.
+  if (!lower.includes("no cream")) fail("line must keep the no-cream tell");
   if (!line.endsWith(".")) fail("line must end with a period");
 
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
